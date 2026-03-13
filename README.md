@@ -1,2 +1,1 @@
-# Jan_Cohorts
-Learning Cloud DevOps
+Clone a public repository: Find an interesting open-source project on GitHub and clone it to your local machine.Add a new file: Create a simple new file (e.g., a README.md or a text file) within your cloned repository.Commit & Push: Stage your new file, commit it with a meaningful message, and push your changes to your local clone
